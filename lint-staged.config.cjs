@@ -1,3 +1,3 @@
 module.exports = {
-  '*.{js,ts}': 'bun run lint:js',
+  '*.{js,ts}': 'pnpm run lint:js',
 };
