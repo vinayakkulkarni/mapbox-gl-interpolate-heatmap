@@ -3,19 +3,28 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
-    "mapbox-gl": "^1.13.2",
+    "mapbox-gl": "^3.37.0",
     "mapbox-gl-interpolate-heatmap": "^0.8.0"
   },
   "devDependencies": {
-    "@types/mapbox-gl": "^1.13.10",
-    "@types/node": "^22.13.14",
-    "typescript": "^5.5.4",
-    "vite": "^5.4.0"
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2"
+  },
+  "engines": {
+    "node": ">=26.15.0"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=26.15.0"
+    }
   }
 }

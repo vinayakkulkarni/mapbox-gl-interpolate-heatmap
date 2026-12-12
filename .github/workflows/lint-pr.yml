@@ -12,7 +12,7 @@ jobs:
     name: Validate PR title
     runs-on: ubuntu-latest
     steps:
-      - uses: amannn/action-semantic-pull-request@v5.5.3
+      - uses: amannn/action-semantic-pull-request@v6.1.4
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -23,6 +23,6 @@ jobs:
       FORCE_COLOR: 1
     runs-on: ubuntu-latest
     steps:
-      - uses: live627/check-pr-signoff-action@v1
+      - uses: live627/check-pr-signoff-action@v1.0.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
