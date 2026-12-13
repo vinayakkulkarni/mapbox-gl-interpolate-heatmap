@@ -59,7 +59,7 @@
     "mapbox-gl-interpolate-heatmap": "^0.8.0",
     "prettier": "^3.10.2",
     "shipjs": "^0.28.4",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "typescript-eslint": "^8.75.0",
     "vite": "^8.4.2",
     "vite-plugin-dts": "^5.1.2"
